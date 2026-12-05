@@ -1,0 +1,14 @@
+# config/disclaimers.yaml
+# PLACEHOLDER TEXT ONLY. Compliance must write and approve the real wording.
+accounts:
+  text: "[Compliance-approved disclaimer for deposit accounts goes here.]"
+savings_and_cds:
+  text: "[Compliance-approved disclaimer for savings, rates, and CDs goes here.]"
+credit_cards:
+  text: "[Compliance-approved disclaimer for credit cards and APRs goes here.]"
+loans:
+  text: "[Compliance-approved disclaimer for loans, APRs, and approval goes here.]"
+investing:
+  text: "[Compliance-approved decline-and-referral language for investing questions goes here.]"
+general:
+  text: "This assistant provides general information only and is not personalized advice."

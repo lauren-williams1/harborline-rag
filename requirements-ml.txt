@@ -1,0 +1,4 @@
+# Optional: real embeddings and a cross-encoder reranker.
+# Then set embedding.backend: sentence_transformers and rerank.backend: cross_encoder
+# in config/settings.yaml, rebuild the index, and recalibrate min_retrieval_score.
+sentence-transformers>=3.0.0
